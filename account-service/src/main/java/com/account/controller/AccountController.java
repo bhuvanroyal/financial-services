@@ -33,10 +33,10 @@ public class AccountController {
         return ResponseEntity.ok(accountService.getAccountById(accountId));
     }
 
-//    @GetMapping("/client/{clientId}")
-//    public ResponseEntity<List<AccountResponse>> getAccountsByClientId(@PathVariable("clientId") Integer clientId) {
-//        return ResponseEntity.ok(accountService.getAccountsByClientId(clientId));
-//    }
+    @GetMapping("/client/{clientId}")
+    public ResponseEntity<List<AccountResponse>> getAccountsByClientId(@PathVariable("clientId") Integer clientId) {
+        return ResponseEntity.ok(accountService.getAccountsByClientId(clientId));
+    }
 
     @PutMapping("/{id}")
     public ResponseEntity<AccountResponse> updateAccount(@PathVariable("id") Long accountId, @Valid @RequestBody AccountRequest accountRequest) {
